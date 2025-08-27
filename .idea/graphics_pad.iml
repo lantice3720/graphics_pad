@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module type="EMPTY_MODULE" version="4">
+  <component name="NewModuleRootManager">
+    <content url="file://$MODULE_DIR$">
+      <sourceFolder url="file://$MODULE_DIR$/crates/editor/src" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/crates/frontend/src" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/crates/highlighter/src" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/crates/renderer/src" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/crates/winit_demo/src" isTestSource="false" />
+      <excludeFolder url="file://$MODULE_DIR$/target" />
+    </content>
+    <orderEntry type="inheritedJdk" />
+    <orderEntry type="sourceFolder" forTests="false" />
+  </component>
+</module>
